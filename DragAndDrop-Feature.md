@@ -9,20 +9,20 @@ Item Elements can only have Code Elements inside
 Code Elements can not have any elements inside of it.
 
 example:
-`<DragAndDrop>`
-	`<Item Name = "Item1">`
-	`</Item>`
-	`<Group Name = "Group 1">`
-		`<Group Name = "Group 2">`
-			`<Item Name = "Item 2">`
-				`<Code>Test</Code>`
-			`</Item>`
-			`<Item Name = "Item3">`
-				`<Code>Test</Code>`
-			`</Item>`
-		`</Group>`
-	`</Group>`
-`</DragAndDrop>`
+`<DragAndDrop>
+	<Item Name = "Item1">
+	</Item>
+	<Group Name = "Group 1">
+		<Group Name = "Group 2">
+			<Item Name = "Item 2">
+				<Code>Test</Code>
+			</Item>
+			<Item Name = "Item3">
+				<Code>Test</Code>
+			</Item>
+		</Group>
+	</Group>
+</DragAndDrop>`
 
 
 ## How to use in NotepadCode
