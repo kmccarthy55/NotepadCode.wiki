@@ -1,0 +1,1 @@
+# NotepadCode Guide
