@@ -10,6 +10,9 @@ Code Elements can not have any elements inside of it.
 
 example:
 
+![](https://github.com/kmccarthy55/NotepadCode/raw/master/Wiki%20Images/DragAndDrop_XMLExample.PNG)
+
+
 
 
 ## How to use in NotepadCode
