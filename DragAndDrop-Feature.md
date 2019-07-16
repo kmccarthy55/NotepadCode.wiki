@@ -15,6 +15,7 @@ example:
 
 ![](https://github.com/kmccarthy55/NotepadCode/raw/master/Wiki%20Images/DragAndDrop_ApplicationExample.PNG)
 
+Code Elements if placed in a parent of a Group or Item will have their Code Element Text appended to the front of the selected node when used in the application. Simply remove those elements from any parents to prevent it from appending to the rest of the text.
 
 ## File Placement
 For the application to read the DragAndDrop files you will need to have them saved as .xml files. As well as place them in a special folder that is created on your desktop the first time the application is ran. It creates a folder in your Document folder called NotepadCode inside of there you will find a folder called DragAndDrop. For it to show up for the application you will need to place a sub folder in that DragAndDrop folder. You can name the folder what you want just note it will show up in your application under View->DragAndDrop as a dropdown item. You can have multiple sub folders inside the DragAndDrop folder. Anytime you make a change you should restart your application if it is running to see the new changes
