@@ -2,4 +2,8 @@
 Once you have a Custom Language that you want to add to NotepadCode you simply need to have it some where on your computer then navigate to 
 * Settings->Preference then select Language Preference Setting.
 * Add Select file in the Open Dialog Window.
+
 From there you can select the new language and then select the colors you want to display. Once all have been select click modify for the colors to be saved. Note that each items in color correspond to a element in the XML file of the Language that was uploaded
+
+## Applying Language to File
+To add a Language to a currently opened file you just need to select Language at the top of the menu and a drop down of all the Languages will load for you to select and click. If you want to remove a language from a file simply click on the same language again and it will turn it off.
