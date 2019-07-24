@@ -25,3 +25,4 @@ Is a Free Software for anyone to use.
 * double click word will highlight and also highlight else were in file it exits
 * Indent indicator line has been added if using a language highlighting
 * Auto indent added. Works by looking at previous lines indenting Can be turned on in user Preference
+* Ability to view words in Language by clicking on the text next to the color that is selected for that group
