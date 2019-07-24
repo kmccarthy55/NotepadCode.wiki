@@ -24,4 +24,4 @@ Is a Free Software for anyone to use.
 * Opening file has been altered to prevent bug on startup
 * double click word will highlight and also highlight else were in file it exits
 * Indent indicator line has been added if using a language highlighting
-* Auto indent added. Works by looking at previous lines indenting
+* Auto indent added. Works by looking at previous lines indenting Can be turned on in user Preference
