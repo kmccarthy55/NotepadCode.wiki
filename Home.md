@@ -16,3 +16,12 @@ Is a Free Software for anyone to use.
 * Detect Language based on extension
 * Ignore capitalization for highlighting trigger words
 * Default file type to .txt when saving a new file
+
+### 1.0.6.0
+* Application now allows to save window size on close. To have default open on Window must open on that window
+* Maximize function has been altered to help prevent bugs
+* Save new file has been altered to prevent bug
+* Opening file has been altered to prevent bug on startup
+* double click word will highlight and also highlight else were in file it exits
+* Indent indicator line has been added if using a language highlighting
+* Auto indent added. Works by looking at previous lines indenting
