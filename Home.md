@@ -26,3 +26,8 @@ Is a Free Software for anyone to use.
 * Indent indicator line has been added if using a language highlighting
 * Auto indent added. Works by looking at previous lines indenting Can be turned on in user Preference
 * Ability to view words in Language by clicking on the text next to the color that is selected for that group
+
+### 1.0.7.0
+* Application will now check to see if file has been modified before asking if you would like to close after a style has been added to the text.
+* HL7 Parsing has been added. It can be found under the View Menu Button. Hit Refresh and it will load the current Text in the text editor.
+* Line numbers has been modified to help with it cutting off some numbers.
