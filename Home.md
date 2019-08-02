@@ -31,3 +31,8 @@ Is a Free Software for anyone to use.
 * Application will now check to see if file has been modified before asking if you would like to close after a style has been added to the text.
 * HL7 Parsing has been added. It can be found under the View Menu Button. Hit Refresh and it will load the current Text in the text editor.
 * Line numbers has been modified to help with it cutting off some numbers.
+
+### 1.0.8.0
+* Code removed for Dark theme title bar. Was causing issues with Max Screen mode on some computers.
+* Tab Control double click in non tab area will create a new tab.
+* Trigger 6 Now is a Wild card so as long as a word has a part of what is indicated in Trigger 6 it will get that highlight.
