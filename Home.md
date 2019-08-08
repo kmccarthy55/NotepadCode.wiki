@@ -36,3 +36,7 @@ Is a Free Software for anyone to use.
 * Code removed for Dark theme title bar. Was causing issues with Max Screen mode on some computers.
 * Tab Control double click in non tab area will create a new tab.
 * Trigger 6 Now is a Wild card so as long as a word has a part of what is indicated in Trigger 6 it will get that highlight.
+
+### 1.0.9.0
+* Compare Text Overhaul
+* Auto save to temp file ever 5 min. Only if it is a file that is new and not been saved.
