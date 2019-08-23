@@ -40,3 +40,9 @@ Is a Free Software for anyone to use.
 ### 1.0.9.0
 * Compare Text Overhaul
 * Auto save to temp file ever 5 min. Only if it is a file that is new and not been saved.
+
+### 1.0.10.0
+* Added GUI for DragAndDrop creation. Under Menu Settings->Drag And Drop Editor. This will allow users to modify and or create new DragAndDrop files for their own personal use
+* Added Language creation and Export can be found under Menu Setting->Preference under the Language Preference Setting.
+* Added Language Default Colors
+* Added Language Color Preview
