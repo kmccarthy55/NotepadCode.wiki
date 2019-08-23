@@ -46,3 +46,4 @@ Is a Free Software for anyone to use.
 * Added Language creation and Export can be found under Menu Setting->Preference under the Language Preference Setting.
 * Added Language Default Colors
 * Added Language Color Preview
+* When closing tab it will now go to the left tab by default instead of the very first tab.
