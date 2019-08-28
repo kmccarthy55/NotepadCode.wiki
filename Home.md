@@ -47,3 +47,9 @@ Is a Free Software for anyone to use.
 * Added Language Default Colors
 * Added Language Color Preview
 * When closing tab it will now go to the left tab by default instead of the very first tab.
+
+### 1.0.11.0
+* Character Panel Been added just like how it is in Notepad++
+* Can now open a second NotepadCode Window from inside the application
+* Can allow files to be dragged into the application
+* allow multi select in open file dialog
