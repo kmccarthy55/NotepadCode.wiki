@@ -1,0 +1,1 @@
+The Char Panel can add Any Char into the text field. To access it simply click menu->View->Char Panel and a window will come up in the application on the left side that will list out all of the chars that can be used. If you double click any of them it will place them in the text Field of your file where your Text cursor currently is.
