@@ -1,24 +1,17 @@
 Allow text to be saved and easily accessible to have added to file.
 
-## Create XML to be read by DragAndDrop
-For DragAndDrop to read the XML it needs to be formatted in a special way.
-* The root Element needs to be called DragAndDrop.
-* Child Elements that are used are Group, Item and Code.
-* Group elements can have Group, Item and Code elements inside.
-* Item Elements can only have Code Elements inside
-* Code Elements can not have any elements inside of it.
-* Each of the Elements will need to have an Attribute of "Name" and the text you would like for the application to display 
+## Creating DragAndDrop File
+To use DragAndDrop feature one needs to have a file for it to work. This sub will go over how to create the file. 
 
-example:
+To create the file the application NotepadCode has a GUI for the users to use to allow it to be a easy process.
+1. Menu->Settings->Drag And Drop Editor This will open the window that will be used to create the xml files that are used.
+2. From this window you can create new or modify existing DragAndDrop files. Once the window is open you can go straight into creating a new one. But if you have already started working on one or have one open click new to start a new one.
+3. "Add Root" is used to create a parent Node which is the Parent. You must click on it first to start creating the files. Once you do you will see a node get created in the treeView. Click on it to enable editing.
+4. Once you select a node you will be able to change the name that shows in the TreeView and to add any text you would like to. Do note when the system reads nodes if it has a parent and that node has text it will prepend it to the text of the selected node.
+5. To add a child you must be selected on a node and then click "Add Child" and it will be created.
+6. When you are ready to save you just need to select Save and pick a name. It will auto make it a .xml file.
 
-![](https://github.com/kmccarthy55/NotepadCode/raw/master/Wiki%20Images/DragAndDrop_XMLExample.PNG)
-
-![](https://github.com/kmccarthy55/NotepadCode/raw/master/Wiki%20Images/DragAndDrop_ApplicationExample.PNG)
-
-Code Elements if placed in a parent of a Group or Item will have their Code Element Text appended to the front of the selected node when used in the application. Simply remove those elements from any parents to prevent it from appending to the rest of the text.
-
-## File Placement
-For the application to read the DragAndDrop files you will need to have them saved as .xml files. As well as place them in a special folder that is created on your desktop the first time the application is ran. It creates a folder in your Document folder called NotepadCode inside of there you will find a folder called DragAndDrop. For it to show up for the application you will need to place a sub folder in that DragAndDrop folder. You can name the folder what you want just note it will show up in your application under View->DragAndDrop as a dropdown item. You can have multiple sub folders inside the DragAndDrop folder. Anytime you make a change you should restart your application if it is running to see the new changes
+## Where to Place DragAndDrop Files
 
 ## Using DragAndDrop
 Once everything is setup you can open your application. Navigate to View->DragAndDrop->subFolder and select the one you want. From there the DragAndDrop window will come up on the left hand side. You will get a list of all the Items you have in the folder and you just need to click on the one you want to open. Note that it can take a few seconds for some to load depending on the size of the item. 
