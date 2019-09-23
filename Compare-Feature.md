@@ -1,4 +1,8 @@
 ## How to Use Compare
-The Current Compare Feature is a simple one as it will search Line by line. Currently it does factor in White spaces. To simply put it if the files are the same but a single blank line added then everything starting with the blank line and down will show up as different.
+Currently there is a line limit of 1024.
 
-To use the Compare you will need to have two files open and have them be side by side of each other on the Tab Control. From here you will need to be on the right Tab. Once you are you can go to View->compare and it will compare the text of the two. Note the one on the right will now be on the left and the left will be on the right.
+To use the Compare you will need to have two files open and have them be side by side of each other on the Tab Control. Then be on the right item you want to compare and then to go View->Compare.
+
+Yellow Highlighted Line indicates that something in the line is different between the two documents. The item that is different will then be highlighted red
+
+Green Highlighted Line indicates it is a new line with new data with it in.
