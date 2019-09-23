@@ -12,6 +12,7 @@ To create the file the application NotepadCode has a GUI for the users to use to
 6. When you are ready to save you just need to select Save and pick a name. It will auto make it a .xml file.
 
 ## Where to Place DragAndDrop Files
+For the system to read the files correctly they must be placed into a certain location on ones computer. Once NotepadCode has been installed and Started one time it will create a folder under the users Document folder. From there you will see a folder called notepadCode->DragAndDrop from here you need to create a subfolder inside DragAndDrop This subFolder text will show up in the application and subFolder are used to organize DragAndDrop xml files. Once the subfolder is in place simply place the xml files into it. The Application will be able to pick up any new xml files if it is in a subfolder that already exsited when the application was opened. But if the subfolder is new then one must close the application and reopen and they will see the change.
 
 ## Using DragAndDrop
 Once everything is setup you can open your application. Navigate to View->DragAndDrop->subFolder and select the one you want. From there the DragAndDrop window will come up on the left hand side. You will get a list of all the Items you have in the folder and you just need to click on the one you want to open. Note that it can take a few seconds for some to load depending on the size of the item. 
