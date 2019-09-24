@@ -53,3 +53,6 @@ Is a Free Software for anyone to use.
 * Can now open a second NotepadCode Window from inside the application
 * Can allow files to be dragged into the application
 * allow multi select in open file dialog
+
+### 1.0.12.0
+* Fixed closing of Tabs when pressing the X on it. Was previously closing wrong tab
