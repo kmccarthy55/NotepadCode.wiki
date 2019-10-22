@@ -56,3 +56,8 @@ Is a Free Software for anyone to use.
 
 ### 1.0.12.0
 * Fixed closing of Tabs when pressing the X on it. Was previously closing wrong tab
+
+### 1.0.13.0
+* Fixes Auto save. if application was closed before Auto back save had saved the current opened files it would once on boot up of application re-open the files
+* HL7 Parsing Detail. This allows the application to process and display information for HL7 fields such as field name and extra items
+* Repository Auto Updates Allows github to be used to auto update items like DragAndDrop and HL7 Parsing Details.
