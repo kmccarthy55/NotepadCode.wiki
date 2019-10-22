@@ -7,6 +7,7 @@ Go to Settings->Update Setting to open up the window that allows configuration.
 This allows for a repository to be used for DragAndDrop and to auto push to other users when updated on github
 
 REQUIRED FIELDS
+
 Folder Name: This is where uses can have DragAndDrop folder auto update. Three items needed to setup is the Folder Name in the <User Document Folder>/Notepadcode/DragAndDrop
 
 Download URL: The raw Location on github to the .zip file containing the files
