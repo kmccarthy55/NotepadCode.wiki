@@ -61,3 +61,7 @@ Is a Free Software for anyone to use.
 * Fixes Auto save. if application was closed before Auto back save had saved the current opened files it would once on boot up of application re-open the files
 * HL7 Parsing Detail. This allows the application to process and display information for HL7 fields such as field name and extra items
 * Repository Auto Updates Allows github to be used to auto update items like DragAndDrop and HL7 Parsing Details.
+
+### 1.0.14.0
+*Fixes issue on first bootup getting error about folder not exisiting
+*Fixes issue where if a file does not have a ext a error message pops up
