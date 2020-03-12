@@ -63,5 +63,8 @@ Is a Free Software for anyone to use.
 * Repository Auto Updates Allows github to be used to auto update items like DragAndDrop and HL7 Parsing Details.
 
 ### 1.0.14.0
-*Fixes issue on first bootup getting error about folder not exisiting
-*Fixes issue where if a file does not have a ext a error message pops up
+* Fixes issue on first bootup getting error about folder not exisiting
+* Fixes issue where if a file does not have a ext a error message pops up
+
+### 1.0.15.0
+* Add Ability to integrate with Github repository by allowing, Clone, Fetch, Pull, commit and push.
