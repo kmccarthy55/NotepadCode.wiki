@@ -68,3 +68,6 @@ Is a Free Software for anyone to use.
 
 ### 1.0.15.0
 * Add Ability to integrate with Github repository by allowing, Clone, Fetch, Pull, commit and push.
+
+### 1.0.16.0
+* Fixes Issue with Github native package not being on some computers
