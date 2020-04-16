@@ -10,3 +10,6 @@ Do note that if you try to place a normal message into the HL7 parser and you cl
 New feature allows one to setup details to be shown when parsing messages, such as Field name.
 
 ## HL7 Parsing Data
+### HL7 Parsing Data Setup
+
+### HL7 Data Auto Update
